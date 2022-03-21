@@ -1,3 +1,3 @@
-##Ram
+## Ram
 _"Using the large horns on the front of your head, you can launch an enemy into the air by bracing (sneaking), and hitting a player."_                                                     
                                                                                                                       Ram is a power that adds velocity on the y axis to entities hit by sneaking. It has a cooldown of 200 ticks (Ten seconds), and currently uses spiderkolo's 21 bar on resource_bar_01.png. Fall damage used by it can be used to kill mobs and players, but its best use is to momentarily distract and confuse players in PvP, and to allow you time to charge your leap and jump away in PvE.
