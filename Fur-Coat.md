@@ -1,0 +1,3 @@
+## Fur Coat
+**_"Your fluffy fur coat makes it much harder to walk in extreme heat, making you have slowness II in hot biomes."_**                  
+Fur coat is a power which gives the player slowness II in hot biomes, which is any biome hotter then 0.95. This applies to Savannas, Windswept Savannas, Savanna Plateaus, Stony Peaks, Sparse Jungles, and all nether biomes. This can be largely negated by effectively using your leap instead of walking. While the advancement Here We Goat Again mentions this power, it's not required to get the Advancement, as it's assumed all rammlings would have Slowness II while in the nether.
