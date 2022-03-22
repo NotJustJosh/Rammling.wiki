@@ -1,0 +1,3 @@
+# Light Weight
+_"Your small size and large, hoofed feet stop you from sinking in powder snow."_                                                                                
+Light Weight is a power that stops players from sinking in powder snow. You can go down into the snow by sneaking, go up by holding jump, and stay on your current layer by not pressing either. The power's called rammling:walkonsnow.json.        
