@@ -1,1 +1,3 @@
+## Brace
+_"Using your strong, goat like legs, you can sneak to negate all fall damage."_                                                                                        
 Brace is a power that negates all damage from falling as long as the player is sneaking. I suggest you hold down shift while falling, as some players die trying to spam the space button while falling, and don't actually end up pressing the space button on impact. This power is called rammling:lessfall.json in the mod's files.
