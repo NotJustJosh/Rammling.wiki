@@ -1,0 +1,3 @@
+# Leap
+_"Using your primary key (G by default), You can take a huge leap in the direction you're facing. Be careful though, you still take fall damage when you aren't bracing. This won't work when using an elytra."_                                                                                                                    
+Leap is arguably the most important power in this origin. By pressing your primary, you are launched wherever you are looking. This power has a ten second cooldown, and uses the resource bar origins:textures/gui/community/spiderkolo/resource_bar_03.png, with index 20. It's referenced in the advancement Space Ram. In the mod, it's called rammling:ram.json.
