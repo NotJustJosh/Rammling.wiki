@@ -1,4 +1,5 @@
 ## Milkable
+Yes, this exists. I suggest you try it out yourself before reading this page, but play however you want 
 <!DOCTYPE html>
 <body>
     <details>
