@@ -3,7 +3,7 @@ Welcome to the wiki for the Rammling origin. Rammling is an goat themed origins 
 ### Advancements
 ### Powers
 [Ram](https://github.com/NotJustJosh/Rammling/wiki/Ram)                                                                                                                 
-[Fur Coat](https://github.com/NotJustJosh/Rammling/wiki/Fur-Coat)
-[Milkable](https://github.com/NotJustJosh/Rammling/wiki/Milkable)
-[Brace](https://github.com/NotJustJosh/Rammling/wiki/Brace)
+[Fur Coat](https://github.com/NotJustJosh/Rammling/wiki/Fur-Coat)                                                                                                        
+[Milkable](https://github.com/NotJustJosh/Rammling/wiki/Milkable)                                                                                                                
+[Brace](https://github.com/NotJustJosh/Rammling/wiki/Brace)                                                                                                               
 ### Tips and Tricks
