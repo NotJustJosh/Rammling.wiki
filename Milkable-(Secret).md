@@ -1,4 +1,4 @@
-## ||Milkable||
+## Milkable
 <!DOCTYPE html>
 <body>
     <details>
