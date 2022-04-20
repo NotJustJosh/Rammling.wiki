@@ -9,5 +9,5 @@ Welcome to the wiki for the Rammling origin. Rammling is an goat themed origins 
 [Insulated](https://github.com/NotJustJosh/Rammling/wiki/Insulated)                                                                                                                 
 [Light Weight](https://github.com/NotJustJosh/Rammling/wiki/Light-Weight)                                                                                                  
 [Small](https://github.com/NotJustJosh/Rammling/wiki/Small)                                                                                                                                                                                                              
-### Tips and Tricks
+### Other
 [Advancement Guide](https://github.com/NotJustJosh/Rammling/wiki/Advancement-Guide)
