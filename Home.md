@@ -11,3 +11,4 @@ Welcome to the wiki for the Rammling origin. Rammling is an goat themed origins 
 [Small](https://github.com/NotJustJosh/Rammling/wiki/Small)                                                                                                                                                                                                              
 ### Other
 [Advancement Guide](https://github.com/NotJustJosh/Rammling/wiki/Advancement-Guide)
+[Credits] (https://github.com/NotJustJosh/Rammling/wiki/Credits)
